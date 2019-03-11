@@ -4,10 +4,6 @@ O projeto "Serviço de Reparo", planejado a partir dos padrões de análise, ref
 # Principais Funcionalidades
 Dentre as funcionalidades existentes no projeto, as principais são: Como cliente, a contratação do serviço, no qual ele poderá escolher, monitorar a execução do mesmo e o pagamento. Como Agenciador, procurar fornecedores de serviço e notificar o cliente sobre o andamento do projeto. Como prestador de serviços: Oferecer serviços e executar o serviço. E, além dos itens citados acima, a emissão da nota fiscal por parte do sistema.
 
-# Diagrama de Casos de Uso
-
-<a href="https://imgur.com/OSQF2cW"><img src="https://i.imgur.com/OSQF2cW.jpg" title="source: imgur.com" /></a>
-
 ***
 
 
