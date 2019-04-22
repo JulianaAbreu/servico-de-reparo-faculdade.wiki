@@ -32,7 +32,7 @@
 
 
 
-|Fluxo Alternativo  2 – |CPF ou CNPJ já cadastrado |
+|Fluxo Alternativo  2 – |CPF/CNPJ já cadastrado |
 |---|---|
 |Ações do Ator|Ações do Sistema |
 |4. Usuário solicita a redefinição de senha e insere o e-mail cadastrado.||
