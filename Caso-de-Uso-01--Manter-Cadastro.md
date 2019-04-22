@@ -42,7 +42,7 @@
 
 
 
-|Fluxo Alternativo  2 – |Cliente menor de 18 anos|
+|Fluxo Alternativo 2 –|Cliente menor de 18 anos|
 |---|---|
 |Ações do Ator |Ações do Sistema |
 ||3. Sistema informa que é necessário que o  usuário  seja maior de idade.|
