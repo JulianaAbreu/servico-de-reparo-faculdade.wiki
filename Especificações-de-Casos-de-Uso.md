@@ -5,7 +5,7 @@
 | RN1               | Usuários devem ser maiores de idade                          |
 | RN2               | O email deverá ser validado a fim de concluir um cadastro    |
 | RN3               | Todo Prestador necessita ter uma Conta Bancária para receber pagamentos |
-| RN4               | Todo Prestador necessita ser MEI ou PJ para prestar serviços via Plataforma |
+| RN4               | Todo Prestador necessita informar CPF ou CNPJ para prestar serviços via Plataforma |
 
 
 
@@ -98,7 +98,7 @@
 | :----------------------------------------------------------- | ------------------------------------------------------------ |
 | Ações do Ator                                                | Ações do Sistema                                             |
 |                                                              | 1. Sistema verifica se usuário já é Prestador                |
-| 2. Escolhe modalidade para prestar serviço (MEI ou PJ) e informa os dados referentes a modalidade | 3. Verifica autenticidade dos dados informados.<br />4. Sistema solicita dados para recebimento de pagamento |
+| 2. Escolhe modalidade para prestar serviço (PF ou PJ) e informa os dados referentes a modalidade | 3. Verifica autenticidade dos dados informados.<br />4. Sistema solicita dados para recebimento de pagamento |
 | 5. Prestador informa dados referentes a uma conta bancária para recebimento | 6. Sistema valida as informações referentes a conta<br />7. Sistema exibe Termos de Uso e solicita aprovação |
 | 8. Confere os termos, realiza aprovação e submete todos os dados | 9. Sistema valida e armazena os dados<br />10. Sistema envia email com um prazo de resposta para total aceitação |
 
