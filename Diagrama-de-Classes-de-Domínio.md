@@ -1,4 +1,4 @@
-<a href="https://imgur.com/OsFgCkK"><img src="https://i.imgur.com/OsFgCkK.jpg" title="source: imgur.com" /></a>
+<a href="https://imgur.com/gY72Gg5"><img src="https://imgur.com/gY72Gg5.jpg" title="source: imgur.com" /></a>
 
 # Padrões de Análise Utilizados
 
