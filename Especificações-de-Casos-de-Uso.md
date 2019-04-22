@@ -6,7 +6,7 @@
 | RN2               | O email deverá ser validado a fim de concluir um cadastro    |
 | RN3               | Todo Prestador necessita ter uma Conta Bancária para receber pagamentos |
 | RN4               | Todo Prestador necessita informar CPF ou CNPJ para prestar serviços via Plataforma |
-
+| RN5               | O cliente deve ter acesso a listagem de serviços ofertados |
 
 
 # Manter Cadastro
@@ -134,5 +134,33 @@
 | 11. Retorna ao Passo 7     |                                                              |
 
 
+# Orçar serviço
+| Identificador |  UC003 |
+| ------------------- | ----------------------------------------------------------------------------------- |
+| Ator Principal | Cliente
+| Resumo | O cliente contrata o serviço prestado pelo provedor, o que inclui planejar a execução do mesmo.
+| Complexidade | Baixa
+| Restrições/Validações | RF5
+| Pré-condições |  A lista de serviços ofertados deve estar disponível para ser vista por este usuário.
+| Pós-condições | O provedor deve confirmar a execução do serviço solicitado
+| Inclusão | Planejar execução do serviço
+| Inclusão | Não há
+----------------------------------------------------
+
+| Fluxo Principal |   |
+| ------------------------------------------ | -------------------------------------------------------------- |
+| 1. O usuário solicita o serviço oferecido | 2. O sistema avisa o provedor da solicitação do seu serviço
+| 3. O Sistema aguarda a resposta do Provedor | 4. O Provedor confirma a execução do serviço
+| 5. O sistema gera um contrato, garantindo a prestação do serviço e pagamento dos custos. | 6. O usuário planeja a execução do serviço.
+| 7. O sistema altera a ordem e o intervalo de tempo das ações a serem executadas no serviço | 8. O serviço é finalizado 
+| 9. O sistema altera o status do serviço para "finalizado".
+------------------------------------------------------
+
+
+
+| Fluxo Alternativo |   |
+| ------------------------------------------- | ---------------------------------------------------------- |
+| 1. O usuário solicita o serviço oferecido | 2. O sistema avisa o provedor da solicitação do seu serviço
+| 3. O sistema aguarda a confirmação do Provedor | 4. O Provedor não confirma a execução do serviço | 5. O sistema não altera os dados do serviço em questão
 
 
