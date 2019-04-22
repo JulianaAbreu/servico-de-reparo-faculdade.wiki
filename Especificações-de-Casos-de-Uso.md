@@ -89,12 +89,9 @@
 | Pré-condições  | Usuário autenticado e confirmado anteriormente via email     |
 | Incluões       | Não Há                                                       |
 | Extensões      | Não Há                                                       |
-
-
-
 | Fluxo Principal                                              |                                                              |
 | :----------------------------------------------------------- | ------------------------------------------------------------ |
-| Ator                                                         | Sistema                                                      |
+| Ações do Ator                                                | Ações do Sistema                                             |
 |                                                              | 1. Sistema verifica se usuário já é Prestador                |
 | 2. Escolhe modalidade para prestar serviço (MEI ou PJ) e informa os dados referentes a modalidade | 3. Verifica autenticidade dos dados informados.<br />4. Sistema solicita dados para recebimento de pagamento |
 | 5. Prestador informa dados referentes a uma conta bancária para recebimento | 6. Sistema valida as informações referentes a conta<br />7. Sistema exibe Termos de Uso e solicita aprovação |
@@ -102,16 +99,16 @@
 
 
 
-| Fluxo Alternativo - Passo 1              | Provedor já cadastrado           |
-| ---------------------------------------- | ----------------------           |
-| Ator                                     | Sistema                          |
-| 2. Executa Caso de Uso "Manter Cadastro" |                                  |
+| Fluxo Alternativo - Passo 1              | Provedor já cadastrado |
+| ---------------------------------------- | ---------------------- |
+| Ações do Ator                            | Ações do Sistema       |
+| 2. Executa Caso de Uso "Manter Cadastro" |                        |
 
 
 
 | Fluxo de Exceção - Passo 3 | Dados informados Incorretamente                        |
 | -------------------------- | ------------------------------------------------------ |
-| Ator                       | Sistema                                                |
+| Ações do Ator              | Ações do Sistema                                       |
 |                            | 4. Sistema fornece feedback sobre os campos incorretos |
 | 5. Retorna ao Passo 2      |                                                        |
 
@@ -119,7 +116,7 @@
 
 | Fluxo de Exceção - Passo 6 | Informações de Conta Inválidas                         |
 | -------------------------- | ------------------------------------------------------ |
-| Ator                       | Sistema                                                |
+| Ações do Ator              | Ações do Sistema                                       |
 |                            | 7. Sistema fornece feedback sobre os campos incorretos |
 | 8. Retorna ao Passo 5      |                                                        |
 
@@ -127,9 +124,10 @@
 
 | Fluxo de Exceção - Passo 9 | Formulário submetido sem aceitar Termos                      |
 | -------------------------- | ------------------------------------------------------------ |
-| Ator                       | Sistema                                                      |
+| Ações do Ator              | Ações do Sistema                                             |
 |                            | 10. Sistema fornece feedback sobre a ausência de confirmação |
 | 11. Retorna ao Passo 7     |                                                              |
+
 
  
 
