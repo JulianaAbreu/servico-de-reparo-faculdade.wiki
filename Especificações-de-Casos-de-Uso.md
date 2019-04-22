@@ -79,6 +79,8 @@
 # Tornar-se Provedor
 
 
+
+
 | Identificador  | UC002                                                        |
 | -------------- | ------------------------------------------------------------ |
 | Nome           | Tornar-se Prestador                                          |
@@ -89,6 +91,9 @@
 | Pré-condições  | Usuário autenticado e confirmado anteriormente via email     |
 | Incluões       | Não Há                                                       |
 | Extensões      | Não Há                                                       |
+
+
+
 | Fluxo Principal                                              |                                                              |
 | :----------------------------------------------------------- | ------------------------------------------------------------ |
 | Ações do Ator                                                | Ações do Sistema                                             |
@@ -127,12 +132,6 @@
 | Ações do Ator              | Ações do Sistema                                             |
 |                            | 10. Sistema fornece feedback sobre a ausência de confirmação |
 | 11. Retorna ao Passo 7     |                                                              |
-
-
- 
-
- 
-
 
 
 
