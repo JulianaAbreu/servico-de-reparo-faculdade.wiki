@@ -21,7 +21,7 @@
 |Pré-condições |A página de cadastro de cliente deve ser carrega e exibida na tela do sistema.|
 |Pós-condição |O cadastro deve ser confirmado, os dados do cliente devem ser armazenados e a tela inicial exibida.|
 |Inclusão|Não há| 
-|Extensão|Não há |
+|Extensão|Tornar-se Provedor |
 
 
 
