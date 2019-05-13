@@ -3,5 +3,5 @@
 
 ## Diagrama de Projeto
 <a href="https://imgur.com/GOXMRni"><img src="https://imgur.com/GOXMRni.jpg" title="source: imgur.com" /></a>
-## Diagram de Sequência
+## Diagrama de Sequência
 <a href="https://imgur.com/uG5xiNu"><img src="https://imgur.com/uG5xiNu.jpg" title="source: imgur.com" /></a>
